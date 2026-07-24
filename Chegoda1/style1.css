@@ -1,0 +1,441 @@
+/* ==============================
+   Общие настройки
+============================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f8f7;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+.container {
+    width: min(1180px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.content-list li {
+    margin-bottom: 7px;
+}
+
+.content-list li::marker {
+    color: #16845e;
+}
+
+
+/* ==============================
+   1. Шапка
+============================== */
+
+.header {
+    padding: 28px 0 16px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e8e5;
+}
+
+.navigation__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+
+    padding: 0;
+    list-style: none;
+}
+
+.navigation__link {
+    color: #16845e;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+
+.navigation__link:hover {
+    opacity: 0.7;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   2. Заголовок
+============================== */
+
+.hero-title {
+    padding: 18px 0;
+    background-color: #ffffff;
+}
+
+.hero-title__heading {
+    color: #16845e;
+    font-size: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* ==============================
+   3. Блок «О себе»
+============================== */
+
+.about {
+    padding: 38px 0 45px;
+    background-color: #ffffff;
+}
+
+.about__layout {
+    display: grid;
+    grid-template-columns: minmax(320px, 500px) 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.about__photo {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.about__content {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.about__title {
+    margin-bottom: 9px;
+
+    color: #16845e;
+    font-size: 22px;
+}
+
+.about__section p + p {
+    margin-top: 7px;
+}
+
+.reviews-link {
+    color: #16845e;
+}
+
+.reviews-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   4. Карточки занятий
+============================== */
+
+.lesson-cards {
+    padding: 30px 0 38px;
+    background-color: #ffffff;
+}
+
+.lesson-cards__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.lesson-card {
+    min-height: 235px;
+    padding: 30px;
+
+    background-color: #ffffff;
+    border: 1px solid #d9e3df;
+    border-radius: 12px;
+}
+
+.lesson-card__heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    width: fit-content;
+    min-width: 230px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+
+    color: #16845e;
+    border-bottom: 1px solid #16845e;
+}
+
+.lesson-card__heading h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.lesson-card__icon {
+    font-size: 30px;
+}
+
+
+/* ==============================
+   5. Процесс обучения
+============================== */
+
+.process {
+    padding: 45px 0 20px;
+    border-top: 1px solid #d9e3df;
+}
+
+.process__content {
+    max-width: 980px;
+    margin-inline: auto;
+}
+
+.process__content p {
+    margin-bottom: 17px;
+}
+
+
+/* ==============================
+   Общие заголовки секций
+============================== */
+
+.section-title {
+    margin-bottom: 12px;
+
+    color: #16845e;
+    font-size: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* ==============================
+   6. Цены
+============================== */
+
+.prices {
+    padding: 18px 0 45px;
+}
+
+.prices__description {
+    margin-bottom: 28px;
+
+    font-size: 18px;
+    text-align: center;
+}
+
+.prices__grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 35px;
+    align-items: center;
+
+    max-width: 820px;
+    margin-inline: auto;
+}
+
+.price {
+    text-align: center;
+}
+
+.price__value {
+    display: block;
+    font-size: 27px;
+}
+
+.price__note {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.price-divider {
+    color: #16845e;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   7. Контакты
+============================== */
+
+.contacts {
+    padding: 20px 0 55px;
+
+    background-color: #ffffff;
+    border-top: 1px solid #d9e3df;
+}
+
+.contacts__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    min-height: 125px;
+    padding: 25px;
+
+    background-color: #ffffff;
+    border: 1px solid #d9e3df;
+    border-radius: 12px;
+}
+
+.contact-card__icon {
+    display: flex;
+    flex: 0 0 58px;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    color: #16845e;
+    font-size: 30px;
+
+    border: 1px solid #16845e;
+    border-radius: 50%;
+}
+
+.contact-card__content h3 {
+    margin-bottom: 5px;
+
+    color: #16845e;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.contact-card__content a {
+    font-size: 18px;
+}
+
+.contact-card__content a:hover {
+    color: #16845e;
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   Планшет
+============================== */
+
+@media (max-width: 900px) {
+    .navigation__list {
+        flex-wrap: wrap;
+    }
+
+    .navigation__link {
+        font-size: 17px;
+    }
+
+    .about__layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about__photo-wrapper {
+        max-width: 570px;
+        margin-inline: auto;
+    }
+
+    .prices__grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .price-divider {
+        transform: rotate(90deg);
+    }
+}
+
+
+/* ==============================
+   Телефон
+============================== */
+
+@media (max-width: 650px) {
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        width: min(100% - 24px, 520px);
+    }
+
+    .navigation__list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-title__heading {
+        font-size: 20px;
+    }
+
+    .about {
+        padding-top: 25px;
+    }
+
+    .about__title {
+        font-size: 20px;
+    }
+
+    .lesson-cards__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lesson-card {
+        padding: 22px;
+    }
+
+    .lesson-card__heading {
+        min-width: 0;
+    }
+
+    .section-title {
+        font-size: 21px;
+    }
+
+    .price__value {
+        font-size: 22px;
+    }
+
+    .price-divider {
+        display: none;
+    }
+
+    .contacts__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        align-items: flex-start;
+    }
+}
